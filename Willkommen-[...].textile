@@ -14,7 +14,7 @@ Um dorthin zu navigieren nutze deine Maus.
 
 h1. About DLA-Marbach
 
-Das Deutsche Literaturarchiv (DLA) in Friedrich Schillers Geburtsort Marbach am Neckar wurde am 12. Juli 1955 gegründet und im April 2005 in Deutsches Literaturarchiv Marbach umbenannt. Sein Träger ist der Verein Deutsche Schillergesellschaft e.V. Das Archiv ist das größte deutsche Literaturarchiv in einer freien Trägerschaft. Es ist Mitglied im Südwestdeutschen Bibliotheksverbund.
+Das Deutsche Literaturarchiv (DLA) in Friedrich Schillers Geburtsort Marbach am Neckar wurde am 12. Juli 1955 gegründet und im April 2005 in Deutsches Literaturarchiv Marbach umbenannt. Sein Träger ist der Verein Deutsche Schillergesellschaft e.V. Das Archiv ist das größte deutsche Literaturarchiv in einer freien Trägerschaft. Es ist Mitglied im Südwestdeutschen Bibliotheksverbund. "test-link zu wiki-seite":https://de.wikipedia.org/wiki/Deutsches_Literaturarchiv_Marbach
 
 h2. About the WDV-Abteilung
 

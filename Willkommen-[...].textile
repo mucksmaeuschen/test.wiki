@@ -3,3 +3,9 @@
 Bis dahin gibt es zur Belustigung aber ein Test-Animated-Katzen-GIF
 
 !https://media.giphy.com/media/14iIByahKpSm9q/giphy.gif!
+
+h1. Navigation
+
+Alle Kapitel des Handbuches finden sich auf der rechten Seite im "Pages"-Dropdown
+
+h2. Um dorthin zu navigieren nutze deine Maus.

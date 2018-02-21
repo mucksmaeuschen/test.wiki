@@ -9,4 +9,5 @@ h1. Navigation
 Alle Kapitel des Handbuches finden sich auf der rechten Seite im "Pages"-Dropdown
 
 h2. Anleitung
+
 Um dorthin zu navigieren nutze deine Maus.
